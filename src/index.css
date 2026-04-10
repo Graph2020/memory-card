@@ -1,1 +1,19 @@
 @import "tailwindcss";
+
+@utility center-elements {
+  @apply flex items-center justify-center flex-col gap-3;
+}
+
+@utility select-section {
+  @apply w-full border-b-2 border-primary outline-none py-1 text-base sm:text-xl;
+}
+
+@utility option-element {
+  @apply bg-primary text-white;
+}
+
+@theme {
+  --color-primary: theme("colors.sky.500");
+  --font-heading: "Rubik", sans-serif;
+  --font-body: "Lato", sans-serif;
+}
