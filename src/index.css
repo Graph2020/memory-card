@@ -10,7 +10,7 @@
   .flip-card {
     perspective: 1000px;
     cursor: pointer;
-    @apply w-32 h-20 rounded-md;
+    @apply w-24 h-16 rounded-md;
   }
 
   .flip-card-inner {

@@ -1,16 +1,27 @@
-import { useState, type JSX } from "react";
+import { type JSX } from "react";
 
-export default function Card(): JSX.Element {
-  const [isFlipped, setIsFlipped] = useState(false);
+type CardProps = {
+  htmlCode: string[];
+  isFlipped: boolean;
+  flipFunction: () => void;
+};
 
+export default function Card({
+  card: { htmlCode, isFlipped, flipFunction },
+}: {
+  card: CardProps;
+}): JSX.Element {
   return (
     <div
       className={`flip-card ${isFlipped ? "flipped" : ""}`}
-      onClick={() => setIsFlipped(!isFlipped)}
+      onClick={flipFunction}
     >
       <div className="flip-card-inner">
         <div className="flip-card-front">?</div>
-        <div className="flip-card-back">Yes</div>
+        <div
+          className="flip-card-back text-4xl"
+          dangerouslySetInnerHTML={{ __html: htmlCode[0] }}
+        />
       </div>
     </div>
   );

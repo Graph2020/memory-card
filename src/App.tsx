@@ -4,8 +4,8 @@ import type { categoryProps } from "./types";
 
 export default function App(): JSX.Element {
   const [startGame, setStartGame] = useState<boolean>(false);
-  const [category, setCategory] = useState<string>("");
-  const [numberOfCards, setNumberOfCards] = useState<string>("");
+  const [category, setCategory] = useState<string>("food-and-drink");
+  const [numberOfCards, setNumberOfCards] = useState<string>("5");
 
   console.log(category, numberOfCards);
 
@@ -54,14 +54,14 @@ function Categories({
         value={category}
         onChange={(e) => setCategory(e.target.value)}
       >
-        <option className="option-element" value="animals">
-          Animals
+        <option className="option-element" value="food-and-drink">
+          food and drink
         </option>
-        <option className="option-element" value="food">
-          Food
+        <option className="option-element" value="travel-and-places">
+          travel and places
         </option>
-        <option className="option-element" value="faces">
-          Faces
+        <option className="option-element" value="animals-and-nature">
+          animals and nature
         </option>
       </select>
 
